@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="mubasheer_splash_bg">#FF050912</color>
+    <color name="mubasheer_bg">#FF101318</color>
+    <color name="mubasheer_surface">#FF191E26</color>
+    <color name="mubasheer_primary">#FF2878EF</color>
+    <color name="mubasheer_cyan">#FF38BDF8</color>
+    <color name="mubasheer_emerald">#FF168B59</color>
+    <color name="black">#FF000000</color>
+    <color name="white">#FFFFFFFF</color>
+</resources>

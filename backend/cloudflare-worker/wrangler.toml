@@ -1,0 +1,9 @@
+name = "mubasheer-browser-proxy"
+main = "worker.js"
+compatibility_date = "2025-01-01"
+
+# Do NOT put real API keys in this file!
+# Store secrets via Cloudflare Dashboard (Workers & Pages -> Settings -> Variables and Secrets)
+# or via CLI:
+#   npx wrangler secret put AUDD_API_KEY
+#   npx wrangler secret put SAFE_BROWSING_API_KEY

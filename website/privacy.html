@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Privacy Policy — Mubasheer Browser &amp; Mubasheer Technologies</title>
+  <meta name="description" content="Plain-language privacy policy for Mubasheer Browser. Zero ad SDKs, local offline chapter storage, optional user-initiated Cloudflare Worker lookups, and strict permission control." />
+  <meta name="robots" content="index, follow" />
+  <link rel="canonical" href="https://mubasheertech.pages.dev/privacy.html" />
+  <link rel="manifest" href="/manifest.webmanifest" />
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%230ea5e9'/%3E%3Ctext x='50%25' y='54%25' text-anchor='middle' dominant-baseline='middle' font-family='sans-serif' font-size='38' font-weight='800' fill='%2306101d'%3EM%3C/text%3E%3C/svg%3E" />
+  <meta name="theme-color" content="#0b1220" />
+  <link rel="stylesheet" href="/styles.css" />
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+
+  <header class="site-header">
+    <div class="container nav">
+      <a class="brand" href="/">
+        <span class="brand-mark" aria-hidden="true">M</span>
+        <span>Mubasheer Technologies</span>
+      </a>
+      <nav class="nav-links" aria-label="Primary navigation">
+        <a href="/">Home</a>
+        <a href="/mubasheer-browser.html">Mubasheer Browser</a>
+        <a href="/faq.html">FAQ</a>
+        <a href="/privacy.html" aria-current="page">Privacy</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main" class="container">
+    <section class="hero">
+      <span class="eyebrow">Last Updated: January 2027</span>
+      <h1>Privacy Policy</h1>
+      <p class="lead">
+        Mubasheer Browser is designed to keep your reading library, history, bookmarks, notes, and
+        preferences on your device. We do not embed advertising SDKs or sell personal data.
+      </p>
+    </section>
+
+    <section class="card">
+      <h2>1. Data Stored Locally on Your Device</h2>
+      <p>
+        Saved offline pages and novel chapters, browsing history, bookmarks, website permissions,
+        reader preferences, highlights &amp; notes, novel download queue state, and Music Discovery
+        history are stored locally on your Android device using Room and DataStore. You can clear
+        history, cookies, cache, or saved chapters from inside the app at any time.
+      </p>
+    </section>
+
+    <section class="card" style="margin-top: 1rem;">
+      <h2>2. Network Requests &amp; Optional Services</h2>
+      <p>
+        When you browse websites, download chapters, or search via your selected search engine,
+        requests go directly from your device (or through your active VPN) to those websites.
+        Optional features that contact external services include:
+      </p>
+      <ul>
+        <li><strong>Catalog Search (Music Discovery):</strong> Queries the public iTunes Search API and MusicBrainz WS/2 API when you submit a search.</li>
+        <li><strong>Audio Recognition &amp; Safe Browsing (optional backend):</strong> Only active when connected to a configured Cloudflare Worker endpoint using server-side secrets (<code>AUDD_API_KEY</code>, <code>SAFE_BROWSING_API_KEY</code>). No private API keys are embedded in the APK.</li>
+        <li><strong>Live Search Suggestions:</strong> Can be toggled off anytime directly inside the Smart Address Bar or Settings.</li>
+      </ul>
+    </section>
+
+    <section class="card" style="margin-top: 1rem;">
+      <h2>3. Microphone, Camera &amp; Location</h2>
+      <p>
+        Audio capture for Music Discovery runs only after you tap Listen or Sing / Hum and stops
+        when you finish. Humming pitch contour analysis runs locally on-device using PCM audio
+        samples without uploading raw recordings unless you explicitly run audio recognition.
+        Websites requesting Camera or Microphone inside WebView are blocked unless you approve the prompt.
+      </p>
+    </section>
+
+    <section class="card" style="margin-top: 1rem;">
+      <h2>4. Third-Party Advertising &amp; Tracking</h2>
+      <p>
+        Mubasheer Browser includes no ad networks, no cross-app tracking SDKs, and includes an
+        optional built-in ad &amp; tracker host blocker for faster, lower-data browsing.
+      </p>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-row">
+      <span>&copy; 2027 Mubasheer Technologies</span>
+      <span><a href="/">Home</a> &middot; <a href="/mubasheer-browser.html">Mubasheer Browser</a></span>
+    </div>
+  </footer>
+</body>
+</html>

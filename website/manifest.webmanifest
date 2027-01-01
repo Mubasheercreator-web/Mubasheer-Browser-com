@@ -1,0 +1,9 @@
+{
+  "name": "Mubasheer Technologies",
+  "short_name": "Mubasheer",
+  "description": "Official site for Mubasheer Technologies and Mubasheer Browser for Android.",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#0b1220",
+  "theme_color": "#0b1220"
+}
